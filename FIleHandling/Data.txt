@@ -1,0 +1,19 @@
+Good [morning/afternoon], sir/madam.
+My name is Thousif Shaik. I'm from Nellore. I have recently completed my B.Tech in Computer Science from Narayana Engineering College.
+
+I have a good command of Python, HTML, CSS, JavaScript, and SQL, and I'm passionate about building solutions that combine logic and creativity. 
+
+I have done internships at:
+
+Brainovision Solutions India Pvt. Ltd as a Web Development Intern, where I worked on a mini projects.
+
+CSEDGE as a Web Designer and Developer Intern, where I designed and developed my portfolio website.
+
+During my final year, I led a team project titled ‘AI-Generated Tweet Detection System,’ where we used machine learning techniques to identify machine-generated tweets. This project helped me strengthen both my technical skills and leadership abilities.
+
+Apart from academics, I’ve been an active member of the Robotics Club and also served as a coordinator for college tech events, which enhanced my teamwork and event management skills.
+
+I’m always eager to learn new technologies and contribute to solve real-world problems. I'm excited about the opportunity to begin my career with TCS, which I believe is the perfect platform to explore and enhance my skills, grow professionally, and contribute to meaningful and impactful projects
+
+Thank you for the opportunity to introduce myself
+
